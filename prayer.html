@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prayer Wall</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadPrayers()">
+<div class="overlay">
+
+<div class="header">
+<img src="logo.png" class="logo">
+Prayer Requests
+</div>
+
+<div class="container">
+
+<textarea id="prayer" placeholder="Write prayer request"></textarea>
+
+<br>
+
+<button onclick="addPrayer()">Submit Prayer</button>
+
+<h3>Prayer Wall</h3>
+
+<div id="prayerList"></div>
+
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+<script src="firebaseConfig.js"></script>
+<script src="script.js"></script>
+
+</div>
+</body>
+</html>

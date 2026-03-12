@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AGC Bethsaida Youth Church</title>
+
+<meta name="description" content="AGC Bethsaida Keringet Youth Church Platform">
+
+<!-- PWA Manifest -->
+<link rel="manifest" href="manifest.json">
+
+<!-- Theme Color -->
+<meta name="theme-color" content="#0b1f3a">
+
+<!-- Apple Mobile Support -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+<!-- App Icons -->
+<link rel="icon" href="logo-192.png">
+<link rel="apple-touch-icon" href="logo-192.png">
+
+<!-- Styles -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+<script>
+
+if ("serviceWorker" in navigator) {
+
+window.addEventListener("load", function () {
+
+navigator.serviceWorker.register("sw.js")
+.then(function(registration) {
+console.log("Service Worker registered");
+})
+.catch(function(error) {
+console.log("Service Worker failed:", error);
+});
+
+});
+
+}
+
+</script>
+<body></body>
+<div class="overlay">
+
+<div class="header">
+<img src="logo.png" class="logo">
+AGC Bethsaida Youth
+</div>
+
+<div class="container">
+
+<h1>Welcome To Our Church Platform</h1>
+
+<a href="register.html"><button>Register</button></a>
+<a href="login.html"><button>Login</button></a>
+
+<br><br>
+
+<a href="profile.html"><button>Enter Dashboard</button></a>
+
+</div>
+</div>
+</body>
+</html>
